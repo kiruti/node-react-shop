@@ -1,0 +1,1 @@
+npm install bycrptjs dotenv express express-async-handler jsonwebtoken mongoose morgan concurrently nodemon  
